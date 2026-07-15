@@ -164,17 +164,3 @@ pip install -r requirements.txt
 
 3.  Run the Jupyter Notebook.
 
-------------------------------------------------------------------------
-
-## 📌 Future Improvements
-
--   Fine-tune MobileNetV2
--   Add ROC-AUC Curve
--   Deploy using Streamlit
--   Improve accuracy with hyperparameter tuning
-
-------------------------------------------------------------------------
-
-## 👨‍💻 Author
-
-**Om Lohakare**
